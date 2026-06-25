@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>ATAELAY</title>
+    <!--
+      SPA fallback for static hosts (e.g. GitHub Pages) that serve 404.html
+      for unknown paths. Redirects to the app root, preserving the path so
+      client-side routing can take over.
+    -->
+    <script>
+      sessionStorage.redirect = location.href;
+    </script>
+    <meta http-equiv="refresh" content="0;URL='/'" />
+  </head>
+  <body></body>
+</html>
